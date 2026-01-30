@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Save Water</title>
+    <link rel="stylesheet" href="http://meyerweb.com/eric/tools/css/reset">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+<div class="bg">
+    <img src="./img/photo-1672603305257-c8fe373f40e6.jfif" alt="water" id="bg_img">
+    <div class="overlay"></div>
+</div>
+<div class="main">
+    <header class="header">
+        <p class="title">
+            Врятуємо воду разом!
+        </p>
+        <img src="./img/holovna-perekhod-ho-1.png" alt="stem" class="stem_logo">
+    </header>
+    <div class="intro">
+        <div class="container intro__text_container">
+            <p class="intro__text">
+                Вода — основа життя на Землі. Вона потрібна щодня, але запаси чистої прісної води обмежені. Через забруднення та надмірне використання цього ресурсу стає дедалі менше.
+                Сучасні технології допомагають економити воду та зменшують витрати. Але вирішальну роль відіграють і наші щоденні дії.
+            </p>
+        </div>
+        <div class="intro__buttons">
+            <button class="intro__button" onclick="scrollExecute(530)">
+                Технології
+            </button>
+            <button class="intro__button intro__button-blue" onclick="scrollExecute(1380)">
+                Що я можу зробити зараз?
+            </button>
+            <button class="intro__button" onclick="scrollExecute(2045)">
+                Заклик до дії
+            </button>
+        </div>
+    </div>
+    <p class="secondary_title">
+        Технології
+    </p>
+    <div class="technology">
+        <div class="container technology__container">
+            <p class="technology__secondary_title">
+                Розумні лічильники
+            </p>
+            <p class="text">
+                Розумні лічильники вимірюють споживання води в реальному часі. Вони показують, скільки води використовується щодня, і допомагають помітити витоки або зайві витрати. Завдяки таким лічильникам люди вчаться контролювати свої звички та економити воду без шкоди для комфорту.
+            </p>
+        </div>
+        <div class="container technology__container">
+            <p class="technology__secondary_title">
+                Інтелектуальні системи поливу
+            </p>
+            <p class="text">
+                Ці системи самостійно визначають, коли рослинам потрібна вода. Вони враховують погоду, вологість ґрунту та температуру повітря. Полив відбувається лише за потреби, що дозволяє зберегти велику кількість води, особливо в сільському господарстві та міських зелених зонах.
+            </p>
+        </div>
+        <div class="container technology__container">
+            <p class="technology__secondary_title">
+                Технології очищення та рециркуляції води
+            </p>
+            <p class="text">
+                Сучасні системи очищення дозволяють використовувати воду повторно. Наприклад, очищена технічна вода може застосовуватися для поливу або миття. Це зменшує навантаження на природні джерела води та допомагає берегти довкілля.
+            </p>
+        </div>
+        <div class="container technology__container">
+            <p class="technology__secondary_title">
+                Системи збору дощової води
+            </p>
+            <p class="text">
+                Дощову воду можна збирати з дахів будинків у спеціальні резервуари. Вона підходить для поливу рослин або господарських потреб. Такі системи зменшують використання питної води та допомагають ефективно використовувати природні ресурси.
+            </p>
+        </div>
+        <div class="container technology__container">
+            <p class="technology__secondary_title">
+                Мобільні додатки для контролю споживання води
+            </p>
+            <p class="text">
+                Спеціальні додатки допомагають відстежувати витрати води, ставити цілі та отримувати поради щодо економії. Вони роблять процес збереження води наочним і цікавим, особливо для молоді.
+            </p>
+        </div>
+        <div class="container technology__container">
+            <p class="technology__secondary_title">
+                Розумні будинки
+            </p>
+            <p class="text">
+                У розумних будинках датчики автоматично перекривають воду при аваріях або витоках. Система контролює споживання і допомагає уникати марних втрат. Це приклад того, як технології роблять життя зручнішим і екологічнішим
+            </p>
+        </div>
+    </div>
+    <div class="do_now">
+        <p class="secondary_title">
+            Що я можу зробити зараз?
+        </p>
+        <div class="task">
+            <p class="text">
+                Закривати кран під час чищення зубів і намилювання рук
+            </p>
+            <button class="task__button" onclick="updateTask(event)"></button>
+        </div>
+        <div class="task">
+            <p class="text">
+                Приймати короткий душ замість ванни
+            </p>
+            <button class="task__button" onclick="updateTask(event)"></button>
+        </div>
+        <div class="task">
+            <p class="text">
+                Вмикати пральну й посудомийну машину лише при повному завантаженні
+            </p>
+            <button class="task__button" onclick="updateTask(event)"></button>
+        </div>
+        <div class="task">
+            <p class="text">
+                Брати участь у шкільних екоініціативах
+            </p>
+            <button class="task__button" onclick="updateTask(event)"></button>
+        </div>
+        <div class="task">
+            <p class="text">
+                Економити воду під час миття велосипедів або взуття
+            </p>
+            <button class="task__button" onclick="updateTask(event)"></button>
+        </div>
+        <div class="task">
+            <p class="text">
+                Повідомляти дорослих про витоки води
+            </p>
+            <button class="task__button" onclick="updateTask(event)"></button>
+        </div>
+        <div class="task">
+            <p class="text">
+                Розповідати друзям і родині про важливість збереження води
+            </p>
+            <button class="task__button" onclick="updateTask(event)"></button>
+        </div>
+    </div>
+    <p class="call">
+        Кожна крапля має значення. Бережи воду!
+    </p>
+</div>
+<script src="index.js"></script>
+</body>
+</html>

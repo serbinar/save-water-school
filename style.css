@@ -1,0 +1,192 @@
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+    display: block;
+}
+body {
+    line-height: 1;
+}
+ol, ul {
+    list-style: none;
+}
+blockquote, q {
+    quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+    content: '';
+    content: none;
+}
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+* {
+    box-sizing: border-box;
+}
+button {
+    outline: none;
+    cursor: pointer;
+    border: none;
+}
+.bg {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+.bg > img {
+    width: 100%;
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    will-change: transform;
+}
+.overlay {
+    background: rgb(0, 0, 0, 0.5);
+    position: relative;
+    z-index: 1;
+    height: 100%;
+    width: 100%;
+}
+.main {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+.main > * {
+    position: relative;
+    z-index: 2;
+}
+p {
+    font-family: "Oswald", sans-serif;
+    color: white;
+    line-height: 110%;
+}
+.container {
+    background: rgba(48, 48, 48, 0.7);
+    border-radius: 5%;
+    padding: 15px;
+    backdrop-filter: blur(10px);
+}
+.header {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+.title {
+    font-size: 4rem;
+    text-align: center;
+}
+.stem_logo {
+    width: 100px;
+}
+.text {
+    font-size: 1.5rem;
+}
+.secondary_title {
+    font-size: 3.5rem;
+    text-align: center;
+}
+.intro {
+    display: flex;
+    justify-content: space-between;
+}
+.intro__text_container {
+    max-width: 40%;
+}
+.intro__text {
+    font-size: 2rem;
+}
+.intro__buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    justify-content: space-between;
+    align-items: center;
+    width: 40%;
+}
+.intro__button {
+    min-width: 410px;
+    font-size: 2rem;
+    border-radius: 10px;
+    padding: 10px;
+    font-family: "Oswald", sans-serif;
+}
+.intro__button-blue {
+    background: #207ad3;
+    color: white;
+}
+.technology {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+.technology__container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.technology__secondary_title {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #9dd1ff;
+}
+.do_now {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.task {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(10px);
+    border: 3px solid #000;
+    padding: 15px;
+    transition: background-color 500ms;
+}
+.task > p {
+    color: black;
+}
+.task-completed {
+    background: rgba(0, 126, 228, 0.6);
+}
+.task-completed > p {
+    color: white;
+}
+.task__button {
+    height: 30px;
+    width: 30px;
+    background: url(./img/check-mark-circle-2-svgrepo-com.svg) 0 0 no-repeat;
+    background-size: cover;
+}
+.call {
+    font-size: 3rem;
+    text-transform: uppercase;
+    text-align: center;
+    margin: 100px;
+}
